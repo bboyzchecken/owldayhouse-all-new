@@ -1,0 +1,293 @@
+{
+  "$meta": {
+    "source": "https://owldayhouse.com/",
+    "note": "English translation of site-content.json, produced for the bilingual switcher. Mirror the Thai structure exactly so both locales stay in sync.",
+    "translatedAt": "2026-06-22"
+  },
+
+  "brand": {
+    "nameTh": "อาวล์ เดย์ เฮ้าส์",
+    "nameEn": "Owl Day House",
+    "legalName": "Owl Day House Co., Ltd.",
+    "tagline": "Shipped fast. Cared for after. By a Thai team.",
+    "location": "Chiang Mai, Thailand"
+  },
+
+  "nav": [
+    { "label": "About", "href": "/about" },
+    { "label": "Services", "href": "/services" },
+    { "label": "Work", "href": "/work" },
+    { "label": "Packages", "href": "/packages" },
+    { "label": "Talon", "href": "/talon" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+
+  "home": {
+    "hero": {
+      "eyebrow": "ODH · A New Journey",
+      "heading": "From a ฿3,900 first website to enterprise-grade systems",
+      "sub": "A Thai team that ships fast and actually sticks around — start small today, then grow without ever switching vendors.",
+      "ctas": [
+        { "label": "Start now ฿3,900", "href": "/talon" },
+        { "label": "View our work", "href": "/work" }
+      ]
+    },
+    "highlights": [
+      "A registered company you can verify, every step of the way",
+      "Tax invoices included, so your accounting stays easy",
+      "A Thai team that sticks around after launch, not just before"
+    ],
+    "ladder": [
+      {
+        "step": 1,
+        "name": "Fast Website (Talon)",
+        "price": "฿3,900",
+        "priceLabel": "Starting at",
+        "description": "A landing page or profile site, ready in 5 days",
+        "href": "/talon",
+        "features": ["One page, everything in one place", "Messenger / LINE buttons, ready to go", "Edits handled by our team"]
+      },
+      {
+        "step": 2,
+        "name": "Business Website",
+        "price": "฿19,000",
+        "priceLabel": "Starting at",
+        "description": "A multi-page company site with a content management system",
+        "href": "/packages",
+        "features": ["Multiple pages, every detail covered", "Built-in news/blog system", "Edit content yourself via CMS"]
+      },
+      {
+        "step": 3,
+        "name": "System / Online Store",
+        "price": "฿59,000",
+        "priceLabel": "Starting at",
+        "description": "A web app, booking system, or online store",
+        "href": "/packages",
+        "features": ["Membership system or shopping cart", "Connect your payment gateway", "A dashboard to manage it all"]
+      },
+      {
+        "step": 4,
+        "name": "Enterprise / Government System",
+        "price": "Quoted per project",
+        "priceLabel": "",
+        "description": "Large-scale systems, such as registration platforms",
+        "href": "/packages",
+        "features": ["Built for high user volume", "Designed around your organization", "Long-term support, no disappearing act"]
+      }
+    ],
+    "featuredWork": ["thammasat-reg", "pezy", "speek"],
+    "ladderSection": {
+      "eyebrow": "4 Steps",
+      "heading": "Start small. Grow with us.",
+      "intro": "Pick the step that fits today, then grow whenever you're ready — no need to switch vendors."
+    },
+    "workSection": {
+      "eyebrow": "Work clients trust",
+      "heading": "Real work, real responsibility",
+      "intro": "From government and universities to everyday businesses — because a system people actually rely on is what's at stake.",
+      "viewSite": "View site →",
+      "viewAll": "View all work →"
+    },
+    "ctaBand": {
+      "eyebrow": "Ready to get started?",
+      "headingPrefix": "Your first website,",
+      "headingEmphasis": "live today",
+      "subheading": "No long forms to fill out. Our Thai team replies in person and tells you exactly which step to start with."
+    }
+  },
+
+  "about": {
+    "heading": "About Us",
+    "mission": "Every business, no matter the size, should be able to start with a good website without a huge upfront investment. We design our services so you can start small and grow as your business grows.",
+    "differentiators": [
+      "A registered, verifiable company",
+      "Tax invoices and proper expense documentation",
+      "A Thai team that keeps caring for your site"
+    ],
+    "proofPoint": "Proof point: the reg.tu.ac.th course registration system for Thammasat University"
+  },
+
+  "services": {
+    "heading": "What We Do",
+    "intro": "Company websites, landing pages, and storefronts that load fast, look great on mobile, and are ready for Google from day one.",
+    "items": [
+      {
+        "name": "Websites",
+        "description": "Company websites, campaign landing pages, and storefronts that load fast, look great on mobile, and are ready for Google from day one.",
+        "features": ["Company / organization websites", "Campaign landing pages", "SEO from day one"]
+      },
+      {
+        "name": "Web & Mobile Apps",
+        "description": "Real, working systems — from booking queues to data dashboards.",
+        "features": ["Membership / booking systems", "Back-office dashboards", "Responsive on every screen size"]
+      },
+      {
+        "name": "Enterprise Systems",
+        "description": "Large-scale systems that need stability and security, such as registration platforms or internal organizational systems.",
+        "features": ["Custom-built for your organization", "Built for high user volume", "Ongoing care and development"]
+      },
+      {
+        "name": "Graphic Design",
+        "description": "Logos, branding, and design that make your image credible and distinct.",
+        "features": ["Logo & branding", "Social media graphics", "Print media"]
+      }
+    ],
+    "cta": { "label": "Talk to us", "href": "https://m.me/owldayhouse" }
+  },
+
+  "work": {
+    "heading": "Our Work",
+    "projects": [
+      {
+        "id": "thammasat-reg",
+        "client": "Thammasat University",
+        "category": "Government / University",
+        "name": "Online Course Registration System",
+        "description": "A registration system supporting tens of thousands of students at once.",
+        "status": "active",
+        "url": "https://reg.tu.ac.th"
+      },
+      {
+        "id": "pezy",
+        "client": "PEZY Online",
+        "category": "Platform / e-Marketplace",
+        "name": "PEZY — e-Marketplace",
+        "description": "A complete online trading platform across web and mobile, with a shop system, product catalog, shopping cart, and promotions.",
+        "status": "discontinued"
+      },
+      {
+        "id": "speek",
+        "client": "SPEEK Academy",
+        "category": "Platform / Web App",
+        "name": "SPEEK — Tutor Matching Platform",
+        "description": "Connects learners with tutors for one-on-one and group sessions, with booking, a points system (SPEEK Points), and dashboards for both instructors and students.",
+        "status": "discontinued"
+      },
+      {
+        "id": "intersant-plus",
+        "client": "Intersant Plus Material",
+        "category": "Business Website",
+        "name": "INTERSANT PLUS",
+        "description": "A website for a uPVC construction materials company, including content structure, design, and a management system to build credibility.",
+        "status": "discontinued"
+      }
+    ],
+    "note": "Some projects were large systems later shut down by the client, so a live link isn't available for every project."
+  },
+
+  "packages": {
+    "heading": "Packages",
+    "buildOnce": [
+      {
+        "name": "Talon (Fast Website)",
+        "price": "฿3,900",
+        "billing": "one-time",
+        "description": "A landing page or profile site, ready in 5 days",
+        "features": [
+          "A complete single-page site",
+          "Messenger/LINE integration",
+          "Edits handled by our Thai team"
+        ],
+        "cta": "Start now"
+      },
+      {
+        "name": "Business Website",
+        "price": "฿19,000",
+        "billing": "one-time",
+        "description": "A multi-page company site with a content management system",
+        "features": [
+          "Multiple pages plus a news/blog system",
+          "Full SEO setup",
+          "Self-editable via CMS"
+        ]
+      },
+      {
+        "name": "System / Online Store",
+        "price": "฿59,000",
+        "billing": "one-time",
+        "description": "A web app, booking system, or online store",
+        "features": [
+          "Membership / shopping cart system",
+          "Payment gateway integration",
+          "Management dashboard"
+        ]
+      },
+      {
+        "name": "Enterprise / Government System",
+        "price": "Quoted per project",
+        "billing": "custom",
+        "description": "Large-scale systems, such as registration platforms",
+        "features": [
+          "Built for high user volume",
+          "Custom-built for your organization",
+          "Long-term support"
+        ]
+      }
+    ],
+    "monthlyCare": [
+      {
+        "name": "Basic Care",
+        "price": "฿390/month",
+        "features": ["Hosting + domain renewal", "Monthly backups", "1 content edit per month"]
+      },
+      {
+        "name": "Business Care",
+        "price": "฿690/month",
+        "popular": true,
+        "features": ["Everything in Basic", "3 content edits per month", "Analytics reports", "1-business-day response time"]
+      },
+      {
+        "name": "Full Care",
+        "price": "฿990/month",
+        "features": ["Unlimited content edits (at the team's discretion)", "Ongoing SEO tuning", "Priority support via LINE"]
+      }
+    ],
+    "note": "The first month of every monthly care plan is free, cancel any time, no commitment.",
+    "cta": "Message us"
+  },
+
+  "talon": {
+    "heading": "Talon",
+    "subheading": "A website package by Owl Day House",
+    "description": "A ready-made package for anyone who wants a professional website fast.",
+    "features": [
+      "Pro design, crafted and tailored by our Thai team",
+      "Starter content + images, ready to use",
+      "Messenger / call / LINE contact buttons",
+      "Connect your own domain + a great-looking mobile experience"
+    ],
+    "price": "฿3,900",
+    "billing": "one-time payment",
+    "turnaround": "5 business days",
+    "monthlyCareRef": "packages.monthlyCare",
+    "cta": { "label": "Message us", "href": "https://m.me/owldayhouse" }
+  },
+
+  "contact": {
+    "heading": "Contact",
+    "phone": "092-455-2450",
+    "messenger": "https://m.me/owldayhouse",
+    "line": { "id": "@owldayhouse", "url": "https://line.me/R/ti/p/@owldayhouse" },
+    "address": "Room B1, 1st Floor, TNC Building, 172 Chaisathan, Saraphi, Chiang Mai 50140",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%20B1%20%E0%B8%8A%E0%B8%B1%E0%B9%89%E0%B8%99%201%20%E0%B8%AD%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%A3%20TNC%20%E0%B9%80%E0%B8%A5%E0%B8%82%E0%B8%97%E0%B8%B5%E0%B9%88%20172%20%E0%B8%95.%E0%B9%84%E0%B8%8A%E0%B8%A2%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%20%E0%B8%AD.%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%A0%E0%B8%B5%20%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%2050140",
+    "hours": "Monday – Friday, 09:00 – 18:00 (after hours, message us on Messenger/LINE)",
+    "social": {
+      "facebook": "https://facebook.com/owldayhouse",
+      "instagram": "https://instagram.com/owldayhouse",
+      "linkedin": "https://linkedin.com/company/owldayhouse"
+    },
+    "hasContactForm": false
+  },
+
+  "chat": {
+    "title": "Chat with us",
+    "status": "We reply fast",
+    "intro": "Drop a quick note — our team will get back to you shortly.",
+    "nameLabel": "Name",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "submitLabel": "Start a conversation",
+    "privacyNote": "We'll open Messenger so our team can reply directly.",
+    "lineAlt": "Prefer LINE? Chat with @owldayhouse"
+  }
+}
